@@ -30,7 +30,7 @@ Design and lab test of a cooling system for a 5 L vessel heated at 100 W, using 
 - Heat loss to the room was ignored in the design
 - The pump was hard to hold steady at such a low flow
 
-## Files
+## Project structure
 
 | File | What it is |
 |---|---|
